@@ -5,7 +5,8 @@ Minecraft plugins are a great way to get one's feet wet with programming in code
 It's also a great way to rapidly prototype your game ideas.
 
 
-> mc version: 1.21.11
+> current Minecraft version: 26.3
+> current Paper version: 26.3
 
 ## Quickstart
 
